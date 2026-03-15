@@ -1,0 +1,308 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1773561077000,
+  "projectRoot": "/Users/johnchen/AICoding/Tetora-restructure",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Go",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "go.mod"
+        ]
+      },
+      {
+        "name": "C/C++",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "Makefile"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "go",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "make build",
+    "testCommand": "make test",
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "assets",
+      "docs",
+      "examples",
+      "scripts"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "assets": {
+      "path": "assets",
+      "purpose": "Static assets",
+      "fileCount": 6,
+      "lastAccessed": 1773561076910,
+      "keyFiles": [
+        "banner.png",
+        "icon.png",
+        "mascot.png",
+        "roadmap.pdf",
+        "roadmap.png"
+      ]
+    },
+    "cmd": {
+      "path": "cmd",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1773561076910,
+      "keyFiles": []
+    },
+    "companion": {
+      "path": "companion",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1773561076910,
+      "keyFiles": []
+    },
+    "dashboard": {
+      "path": "dashboard",
+      "purpose": null,
+      "fileCount": 18,
+      "lastAccessed": 1773561076911,
+      "keyFiles": [
+        "agents.js",
+        "body.html",
+        "capabilities.js",
+        "charts.js",
+        "core.js"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 15,
+      "lastAccessed": 1773561076911,
+      "keyFiles": [
+        "configuration.md",
+        "discord-multitasking.md",
+        "hooks.md",
+        "taskboard.md",
+        "troubleshooting.md"
+      ]
+    },
+    "examples": {
+      "path": "examples",
+      "purpose": "Example code",
+      "fileCount": 24,
+      "lastAccessed": 1773561076911,
+      "keyFiles": [
+        "SOUL.example.md",
+        "config.example.json",
+        "jobs.example.json",
+        "test-external-all.sh",
+        "test-external-auth.sh"
+      ]
+    },
+    "extension": {
+      "path": "extension",
+      "purpose": null,
+      "fileCount": 4,
+      "lastAccessed": 1773561076911,
+      "keyFiles": [
+        "background.js",
+        "manifest.json",
+        "popup.html",
+        "popup.js"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 4,
+      "lastAccessed": 1773561076912,
+      "keyFiles": [
+        "ai_prompts.md",
+        "char_0.png",
+        "characters.example.json",
+        "generate_sprites.py"
+      ]
+    },
+    "tasks": {
+      "path": "tasks",
+      "purpose": null,
+      "fileCount": 13,
+      "lastAccessed": 1773561076912,
+      "keyFiles": [
+        "bug-worktree-data-loss.md",
+        "childsem-improvements.md",
+        "discuss-workflow-editor-v2.md",
+        "lessons.md",
+        "plan-idle-trigger.md"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "internal/workflow/workflow.go",
+      "accessCount": 10,
+      "lastAccessed": 1773562141277,
+      "type": "file"
+    },
+    {
+      "path": "internal/http/http_docs.go",
+      "accessCount": 5,
+      "lastAccessed": 1773562126883,
+      "type": "file"
+    },
+    {
+      "path": "main.go",
+      "accessCount": 4,
+      "lastAccessed": 1773561441370,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 4,
+      "lastAccessed": 1773561467952,
+      "type": "directory"
+    },
+    {
+      "path": "go.mod",
+      "accessCount": 3,
+      "lastAccessed": 1773561438784,
+      "type": "file"
+    },
+    {
+      "path": "internal/http/dashboard.go",
+      "accessCount": 3,
+      "lastAccessed": 1773562024338,
+      "type": "file"
+    },
+    {
+      "path": "workflow.go",
+      "accessCount": 2,
+      "lastAccessed": 1773561644227,
+      "type": "file"
+    },
+    {
+      "path": "dashboard.go",
+      "accessCount": 2,
+      "lastAccessed": 1773561644283,
+      "type": "file"
+    },
+    {
+      "path": "http_docs.go",
+      "accessCount": 2,
+      "lastAccessed": 1773561644335,
+      "type": "file"
+    },
+    {
+      "path": "internal/http/apidocs.go",
+      "accessCount": 2,
+      "lastAccessed": 1773562024531,
+      "type": "file"
+    },
+    {
+      "path": "cmd/tetora-plugin-browser/main.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561302103,
+      "type": "file"
+    },
+    {
+      "path": "app.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561302508,
+      "type": "file"
+    },
+    {
+      "path": "apidocs.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561302634,
+      "type": "file"
+    },
+    {
+      "path": "http.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561326602,
+      "type": "file"
+    },
+    {
+      "path": "signal_unix.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561326729,
+      "type": "file"
+    },
+    {
+      "path": "dashboard.html",
+      "accessCount": 1,
+      "lastAccessed": 1773561332836,
+      "type": "file"
+    },
+    {
+      "path": "config.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561365922,
+      "type": "file"
+    },
+    {
+      "path": "extension/manifest.json",
+      "accessCount": 1,
+      "lastAccessed": 1773561373981,
+      "type": "file"
+    },
+    {
+      "path": "dispatch.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561376940,
+      "type": "file"
+    },
+    {
+      "path": "companion/mobile/manifest.json",
+      "accessCount": 1,
+      "lastAccessed": 1773561376992,
+      "type": "file"
+    },
+    {
+      "path": "examples/config.example.json",
+      "accessCount": 1,
+      "lastAccessed": 1773561379784,
+      "type": "file"
+    },
+    {
+      "path": "cmd/tetora-plugin-docker-sandbox/main.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561394628,
+      "type": "file"
+    },
+    {
+      "path": "pwa.go",
+      "accessCount": 1,
+      "lastAccessed": 1773561399836,
+      "type": "file"
+    },
+    {
+      "path": "dashboard/head.html",
+      "accessCount": 1,
+      "lastAccessed": 1773561405570,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
